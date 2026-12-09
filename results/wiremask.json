@@ -1,0 +1,58 @@
+{
+ "fixed_order_best_over_25_uniform_proposals": 18,
+ "orders_total": 720,
+ "orders_reaching_17": 132,
+ "fixed": [
+  [
+   18,
+   null
+  ],
+  [
+   18,
+   null
+  ],
+  [
+   18,
+   null
+  ],
+  [
+   18,
+   null
+  ],
+  [
+   18,
+   null
+  ]
+ ],
+ "free": [
+  [
+   17,
+   15
+  ],
+  [
+   17,
+   6
+  ],
+  [
+   17,
+   17
+  ],
+  [
+   17,
+   11
+  ],
+  [
+   17,
+   5
+  ]
+ ],
+ "seconds_per_search": 0.048,
+ "example_17_order": [
+  "Core",
+  "Cache",
+  "MemCtrl",
+  "DMA",
+  "Accel",
+  "IO"
+ ]
+}

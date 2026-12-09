@@ -1,0 +1,164 @@
+{
+ "possible_boards_by_step": [
+  1,
+  25,
+  600,
+  13800,
+  303600,
+  6375600
+ ],
+ "lr_0.02": [
+  {
+   "seed": 0,
+   "lr": 0.02,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 2300,
+   "boards_seen_by_step": [
+    1,
+    25,
+    264,
+    498,
+    666,
+    846
+   ]
+  },
+  {
+   "seed": 1,
+   "lr": 0.02,
+   "final": 21,
+   "first_hit": null,
+   "boards_seen": 3000,
+   "boards_seen_by_step": [
+    1,
+    25,
+    255,
+    596,
+    900,
+    1223
+   ]
+  },
+  {
+   "seed": 2,
+   "lr": 0.02,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 3026,
+   "boards_seen_by_step": [
+    1,
+    25,
+    252,
+    535,
+    892,
+    1321
+   ]
+  },
+  {
+   "seed": 3,
+   "lr": 0.02,
+   "final": 21,
+   "first_hit": null,
+   "boards_seen": 2670,
+   "boards_seen_by_step": [
+    1,
+    25,
+    285,
+    558,
+    777,
+    1024
+   ]
+  },
+  {
+   "seed": 4,
+   "lr": 0.02,
+   "final": 21,
+   "first_hit": 1181,
+   "boards_seen": 3005,
+   "boards_seen_by_step": [
+    1,
+    25,
+    327,
+    666,
+    897,
+    1089
+   ]
+  }
+ ],
+ "lr_0.002": [
+  {
+   "seed": 0,
+   "lr": 0.002,
+   "final": 21,
+   "first_hit": null,
+   "boards_seen": 28542,
+   "boards_seen_by_step": [
+    1,
+    25,
+    600,
+    5520,
+    9379,
+    13017
+   ]
+  },
+  {
+   "seed": 1,
+   "lr": 0.002,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 30035,
+   "boards_seen_by_step": [
+    1,
+    25,
+    600,
+    5184,
+    10003,
+    14222
+   ]
+  },
+  {
+   "seed": 2,
+   "lr": 0.002,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 25445,
+   "boards_seen_by_step": [
+    1,
+    25,
+    599,
+    4649,
+    8226,
+    11945
+   ]
+  },
+  {
+   "seed": 3,
+   "lr": 0.002,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 25071,
+   "boards_seen_by_step": [
+    1,
+    25,
+    596,
+    4398,
+    8205,
+    11846
+   ]
+  },
+  {
+   "seed": 4,
+   "lr": 0.002,
+   "final": 18,
+   "first_hit": null,
+   "boards_seen": 27568,
+   "boards_seen_by_step": [
+    1,
+    25,
+    600,
+    4940,
+    9032,
+    12970
+   ]
+  }
+ ]
+}

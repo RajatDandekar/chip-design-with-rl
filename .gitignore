@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+film/audio/
+film/sfx/
+film/sheets/
+film/out/
+*.blend
+*.blend1
